@@ -2,7 +2,7 @@
 
 一只会在 Windows 桌面安家的小鲸鱼。白天出门散步，捡贝壳布置小窝，夜里换上演出服，把桌面变成小小的演唱会。
 
-[下载 Windows 版](https://github.com/zouxinhao594-alt/FatFishPet/releases/latest/download/FatFishPet-Windows-x64.zip) · [三分钟介绍视频 · 曼波配音](https://github.com/zouxinhao594-alt/FatFishPet/releases/latest/download/FatFishPet-VIBE.mp4)
+[下载 Windows 版](https://github.com/zouxinhao594-alt/FatFishPet/releases/latest/download/FatFishPet-v1.0.0-Windows-x64.zip) · [三分钟介绍视频 · 曼波原声短句与中文字幕](https://github.com/zouxinhao594-alt/FatFishPet/releases/latest/download/FatFishPet-VIBE-Mambo.mp4)
 
 ![十套衣服和每套专属的麦克风](docs/wardrobe.png)
 
@@ -32,7 +32,7 @@
 
 发起聊天时会把当前消息、角色设定、心情和最近最多 12 条对话发送给你配置的模型。识别出的本地口令由桌宠处理。普通语音聊天使用转写后的文字。
 
-已有 FatFish V2 服务的用户可以设置 `FATFISH_ROOT` 指向该项目根目录，沿用服务的角色卡和渠道配置。心情同步、控制台与语音朗读使用本机端口 3092，朗读另需将 `FATFISH_VOICE_DIR` 指向该服务的 `data/media/tts`。视频中的曼波旁白是为短片单独制作的音轨。
+已有 FatFish V2 服务的用户可以设置 `FATFISH_ROOT` 指向该项目根目录，沿用服务的角色卡和渠道配置。心情同步、控制台与语音朗读使用本机端口 3092，朗读另需将 `FATFISH_VOICE_DIR` 指向该服务的 `data/media/tts`。曼波音效用于介绍短片。
 
 ## 可选的离线语音识别
 
@@ -53,4 +53,6 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\verify.ps1 -SkipA
 
 ## 致谢
 
-介绍视频以 [MamboTTS 的曼波音色样本](https://github.com/zhengziyi0117/MamboTTS/blob/29e63dee2fb8d1746d869557f8c4a366104cbb7c/models/refer.wav) 为参考，使用本地 IndexTTS 合成解说。离线识别使用 [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) 与 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)。
+视频采用原创配乐、中文字幕和曼波原声短句。音效来源见 Myinstants 的[曼波](https://www.myinstants.com/en/instant/mamboman-bo-shi-ge-ju-matikanetannhauser-9173/)、[惊叹](https://www.myinstants.com/en/instant/wow-matikane-tannhauser-2945/)、[笑声](https://www.myinstants.com/en/instant/mambo-laugh-matikanetannhauser-50758/)、[招呼](https://www.myinstants.com/en/instant/mambo-matikanetannhauser-9303/)和[节奏短句](https://www.myinstants.com/en/instant/matikanetannhauser-59857/)。
+
+离线识别使用 [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) 与 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)。
