@@ -1,0 +1,57 @@
+﻿{
+  "folders": [
+    {
+      "name": "大肥鱼桌宠",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "asr/lib": true
+    },
+    "search.exclude": {
+      "**/asr/lib/**": true,
+      "**/*.onnx": true
+    },
+    "workbench.startupEditor": "none"
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "构建桌宠",
+        "type": "process",
+        "command": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "${workspaceFolder}/build.ps1"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder}"
+        },
+        "group": "build",
+        "problemMatcher": "$msCompile"
+      },
+      {
+        "label": "验证桌宠",
+        "type": "process",
+        "command": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-STA",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "${workspaceFolder}/verify.ps1"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder}"
+        },
+        "problemMatcher": []
+      }
+    ]
+  }
+}
